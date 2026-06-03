@@ -1,0 +1,16 @@
+adapters/
+adapters_indist/
+*.safetensors
+*.pt
+*.pth
+
+chroma/
+*.sqlite3
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.DS_Store
+Thumbs.db

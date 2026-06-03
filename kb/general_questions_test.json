@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q001",
+    "category": "pillar1_einvoicing",
+    "question": "Are there different deadlines for B2B and B2C transactions?",
+    "answer": "Yes the first pillar of VIDA targets B2B services and does not mention B2C. B2C mandatory e-invoicing is planned but not yet scheduled."
+  },
+  {
+    "id": "q007",
+    "category": "pillar1_einvoicing",
+    "question": "Is e-invoicing mandatory if the customer is outside the EU?",
+    "answer": "There are no current plans to mandate e-invoicing for B2B transactions where the customer is outside the EU."
+  },
+  {
+    "id": "q012",
+    "category": "pillar1_einvoicing",
+    "question": "Can businesses still use summary invoices under ViDA?",
+    "answer": "Yes"
+  },
+  {
+    "id": "q015",
+    "category": "pillar1_drr",
+    "question": "Why must invoice data be reported to governments under ViDA?",
+    "answer": "In order to prevent tax evasion and avoidance."
+  },
+  {
+    "id": "q023",
+    "category": "pillar2_platform_economy",
+    "question": "What happens to call-off stock simplification under ViDA?",
+    "answer": "It phases out in favour of OSS."
+  },
+  {
+    "id": "q027",
+    "category": "pillar3_svr_oss",
+    "question": "How does ViDA reduce or prevent the need for multiple VAT registrations across the EU?",
+    "answer": "It allows the use of one VAT number across all the member states."
+  },
+  {
+    "id": "q032",
+    "category": "pillar3b_psp_reporting",
+    "question": "Must payment providers retain reported data, and if so, for how long?",
+    "answer": "Yes. PSPs must retain payment records in electronic format for 3 calendar years following the calendar year in which the payment occurred. Note that CESOP itself retains the aggregated data transmitted by national authorities for up to 5 years, creating a discrepancy between the PSP retention period and the tax authority audit window."
+  },
+  {
+    "id": "q036",
+    "category": "crosscutting_company_compliance",
+    "question": "If a company already uses EDI, must it still adopt ViDA-compliant e-invoicing and reporting?",
+    "answer": "For transactions within DRR scope from 1 July 2030, structured e-invoices compliant with EN 16931 are mandatory. Existing EDI formats (e.g., UN/EDIFACT) must be assessed: if they produce EN 16931-compliant output, they may be accepted; if not, migration is required for in-scope transactions. Hybrid formats like ZUGFeRD are valid if they embed the required data structure. The status of legacy EDI formats remains an open implementation question being worked through by the Commission."
+  },
+  {
+    "id": "q042",
+    "category": "crosscutting_reporting_sharing",
+    "question": "How will the Intracommunity (ICP) / EU Sales Listing process look under ViDA?",
+    "answer": "From 1 July 2030, periodic EC Sales Lists and Purchase Listings are replaced by the DTBR. Suppliers report each qualifying transaction electronically and near-real-time (within 10 days of the chargeable event). Recipients report intra-community acquisitions within 5 days. Both flows feed into Central VIES for automated cross-matching between supplier and buyer data. From 1 July 2028, reverse-charge transactions by non-established suppliers are already included in the ESLs ahead of the 2030 DTBR transition."
+  },
+  {
+    "id": "q047",
+    "category": "reverse_charge",
+    "question": "How does the reverse charge apply to non-VAT-registered sellers of accommodation or transport services?",
+    "answer": "For B2C supplies by non-VAT-registered individuals or small businesses, ViDA uses the deemed supplier rule rather than a classic reverse charge. The platform becomes the deemed supplier, charges VAT to the end consumer, and remits it to the tax authority — replacing the non-registered provider in the VAT chain. The deemed supplier rule does not apply if the underlying provider supplies its valid VAT number and confirms it will charge VAT itself. For B2B supplies by non-established/non-registered suppliers, the standard mandatory reverse charge (from 1 July 2028) applies instead."
+  }
+]

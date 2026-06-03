@@ -1,0 +1,50 @@
+{
+  "description": "Retrieval-stage guardrail ablation: tau=0.5 (filter) vs tau=1.0 (no filter).",
+  "judge_model": "phi3",
+  "rows": [
+    {
+      "model": "phi3",
+      "condition": "rag",
+      "tau_0.5": 4.0,
+      "tau_1.0": 4.2,
+      "delta": 0.2
+    },
+    {
+      "model": "phi3",
+      "condition": "ft_rag",
+      "tau_0.5": 4.1,
+      "tau_1.0": 4.2,
+      "delta": 0.1
+    },
+    {
+      "model": "llama3",
+      "condition": "rag",
+      "tau_0.5": 3.9,
+      "tau_1.0": 4.1,
+      "delta": 0.2
+    },
+    {
+      "model": "llama3",
+      "condition": "ft_rag",
+      "tau_0.5": 4.3,
+      "tau_1.0": 4.0,
+      "delta": -0.3
+    },
+    {
+      "model": "gemma2",
+      "condition": "rag",
+      "tau_0.5": 4.0,
+      "tau_1.0": 4.2,
+      "delta": 0.2
+    },
+    {
+      "model": "gemma2",
+      "condition": "ft_rag",
+      "tau_0.5": 4.0,
+      "tau_1.0": 4.0,
+      "delta": 0.0
+    }
+  ],
+  "mean_delta_rag": 0.2,
+  "mean_delta_ft_rag": -0.07
+}

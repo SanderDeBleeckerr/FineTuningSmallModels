@@ -1,0 +1,62 @@
+services:
+  ollama:
+    build: ./docker/ollama
+    container_name: ollama
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ./ollama:/root/.ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0
+      - NVIDIA_VISIBLE_DEVICES=all
+      - OLLAMA_NUM_CTX=8192
+    gpus: all
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:11434/api/tags"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  rag:
+    build: ./rag
+    container_name: rag
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./kb:/kb:ro
+      - rag_chroma:/data/chroma
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+      - CHROMA_PATH=/data/chroma
+      - DOCS_PATH=/kb/docs/Raw
+      - FT_INFERENCE_URL=http://ft_inference:8001
+      - RAG_DISTANCE_THRESHOLD=${RAG_DISTANCE_THRESHOLD:-0.5}
+      - RAG_SYSTEM_PROMPT=${RAG_SYSTEM_PROMPT:-Expert on EU VAT (ViDA) regulations. Concise, factual answers.}
+    depends_on:
+      ollama:
+        condition: service_healthy
+
+  ft_inference:
+    build: ./ft_inference
+    container_name: ft_inference
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./adapters:/adapters:ro
+    environment:
+      - ADAPTERS_PATH=/adapters
+      - HF_TOKEN=${HF_TOKEN}  # needed for llama3 and gemma2
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  rag_chroma:

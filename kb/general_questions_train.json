@@ -1,0 +1,242 @@
+[
+  {
+    "id": "q002",
+    "category": "pillar1_einvoicing",
+    "question": "Are there country-specific deadlines for adopting e-invoicing?",
+    "answer": "The targetdate for mandatory e-invoicing under ViDA is January 1, 2030, for all EU member states. However, individual countries may choose to implement e-invoicing requirements earlier than this date. Businesses should check with their local tax authorities for specific deadlines and requirements in their respective countries."
+  },
+  {
+    "id": "q003",
+    "category": "pillar1_einvoicing",
+    "question": "Are there country-specific exemptions from mandatory e-invoicing?",
+    "answer": "No, even though the deadlines differ between EU member states, there are no exempt countries. Only new EU member states might be granted a temporary exemption period upon joining the union."
+  },
+  {
+    "id": "q004",
+    "category": "pillar1_einvoicing",
+    "question": "What invoice data must be captured under ViDA’s requirements?",
+    "answer": "For the mandatory e-invoicing date any EU supported invoice format can be used, for digital reporting requirements further specifications are pending. "
+  },
+  {
+    "id": "q005",
+    "category": "pillar1_einvoicing",
+    "question": "What are the penalties for failing to comply with mandatory e-invoicing?",
+    "answer": "Penalties for non-compliance are country specific. Given a specific country I can provide more details."
+  },
+  {
+    "id": "q006",
+    "category": "pillar1_einvoicing",
+    "question": "Is e-invoicing mandatory if the supplier is outside the EU?",
+    "answer": "Before 2030 no, after 2030 yes via Digital Reporting Requirements."
+  },
+  {
+    "id": "q008",
+    "category": "pillar1_einvoicing",
+    "question": "Will paper invoices be abolished or no longer required under ViDA in 2030?",
+    "answer": "For paper invoices the recipient would no longer be required to accept them, member states can still accept paper invoices for transactions not subject to reporting obligations. Paper invoices are inclined to phase out but not forced out by ViDa"
+  },
+  {
+    "id": "q009",
+    "category": "pillar1_einvoicing",
+    "question": "What is the difference between e-invoicing obligations for suppliers versus customers?",
+    "answer": "The obligation is on the side of the supplier to issue e-invoices."
+  },
+  {
+    "id": "q010",
+    "category": "pillar1_einvoicing",
+    "question": "Will e-invoicing ever be required for transactions with private persons?",
+    "answer": "No, there are currently no plans to require e-invoicing for private non commercial transactions."
+  },
+  {
+    "id": "q011",
+    "category": "pillar1_einvoicing",
+    "question": "Within how many days after a transaction must an e-invoice be issued?",
+    "answer": "For cross-border transactions the deadline would be 10 days after the chargeable event. Summary invoices have a deadline 10 days after the calendar month. Recipients may also need to report data 5 days after receiving."
+  },
+  {
+    "id": "q013",
+    "category": "pillar1_drr",
+    "question": "What is the Digital Reporting Requirement (DRR)?",
+    "answer": "It is real-time digital reporting for cross-border trade based on e-invoicing."
+  },
+  {
+    "id": "q014",
+    "category": "pillar1_drr",
+    "question": "At what interval must invoice data be submitted to authorities under DRR?",
+    "answer": "There is no concrete interval defined at this moment, the expectation is near realtime"
+  },
+  {
+    "id": "q016",
+    "category": "pillar1_drr",
+    "question": "Who will be able to access the reported invoice data?",
+    "answer": "The european union and the respective member states."
+  },
+  {
+    "id": "q017",
+    "category": "pillar1_drr",
+    "question": "What should businesses do if the governmental reporting system is temporarily non-operational?",
+    "answer": "There is no universal rule for what should happen if the e-invoicing platform becomes unavailable. A member state may dictate it's own rules for such cases."
+  },
+  {
+    "id": "q018",
+    "category": "pillar1_drr",
+    "question": "Are there differences between B2B and B2G reporting obligations?",
+    "answer": "B2G is obligatory since 2019 while B2B is becoming obligatory depending on the member state the businesses are located in."
+  },
+  {
+    "id": "q019",
+    "category": "pillar2_platform_economy",
+    "question": "How does ViDA affect suppliers of accommodation or transport services who do not have or do not provide a VAT number?",
+    "answer": "The platform has to report the transaction for them as 'deemed supplier' and withold VAT if applicable."
+  },
+  {
+    "id": "q020",
+    "category": "pillar2_platform_economy",
+    "question": "How does ViDA define the platform’s role as a deemed supplier?",
+    "answer": "ViDA specifically states 'short-term accommodation rental sector and the sector of passenger transport by road', there the platform as deemed supplier can be required due the actual supplier being non-taxable persons or taxable persons availing themselves of the special scheme for small enterprises."
+  },
+  {
+    "id": "q021",
+    "category": "pillar2_platform_economy",
+    "question": "How does ViDA influence VAT obligations for platforms that serve cross-border customers?",
+    "answer": "VIDA influences cross-border customers via non union OSS and DRR obligation. Currently "
+  },
+  {
+    "id": "q022",
+    "category": "pillar2_platform_economy",
+    "question": "Is the second pillar of ViDA applicable for platforms offering long-term stay accomodations?",
+    "answer": "No not directly."
+  },
+  {
+    "id": "q024",
+    "category": "pillar2_platform_economy",
+    "question": "How will ViDA prevent tax fraud?",
+    "answer": "Via the universal reporting the monitoring can happen per transaction for allowing cross-matching data increasing the control capabilities of tax authorities."
+  },
+  {
+    "id": "q025",
+    "category": "pillar3_svr_oss",
+    "question": "What changes does ViDA introduce to the OSS (One Stop Shop)?",
+    "answer": "OSS returns will be extended to ecommerce and own stock movements. For non member states the OSS registration of the origin country will be possible."
+  },
+  {
+    "id": "q028",
+    "category": "pillar3_svr_oss",
+    "question": "Are businesses required to register for OSS if they operate in another EU country by 2030?",
+    "answer": "They are not required, VIDA shifts the VAT accounting to the recipient via their domestic return."
+  },
+  {
+    "id": "q029",
+    "category": "pillar3b_psp_reporting",
+    "question": "What payment data must be captured and reported under ViDA?",
+    "answer": "PSPs must record and report payee name/business name, payee account ID (IBAN or equivalent), BIC of payee's PSP, VAT/tax number if available, payee address, payment date/time, amount and currency, Member State of origin, and transaction ID. Reporting is triggered only when a payee receives more than 25 cross-border payments from the same PSP in a calendar quarter. This obligation operates via the CESOP framework (in force since January 2024), which ViDA integrates into the broader Central VIES anti-fraud architecture."
+  },
+  {
+    "id": "q030",
+    "category": "pillar3b_psp_reporting",
+    "question": "Are banks and payment service providers subject to ViDA's reporting obligations?",
+    "answer": "Yes. All PSPs as defined under PSD2 are in scope: credit institutions (banks), payment institutions, electronic money institutions, and post office giro institutions. Notably, the small PSP exemption under Article 32 of PSD2 does not waive the CESOP reporting obligation — even small PSPs must report."
+  },
+  {
+    "id": "q031",
+    "category": "pillar3b_psp_reporting",
+    "question": "Are there penalties for failing to report payment data?",
+    "answer": "EU-level legislation sets no specific penalties — enforcement is left entirely to Member States. Member States have introduced their own sanctions, some comparable in severity to AML non-compliance penalties. For example, Finland imposes a maximum negligence penalty of €15,000 per infringement. Non-compliance may also trigger GDPR violations if personal data is incorrectly handled."
+  },
+  {
+    "id": "q033",
+    "category": "pillar3b_psp_reporting",
+    "question": "Must intra-group payments (e.g., holding and subsidiary transactions) be reported under ViDA?",
+    "answer": "There is no explicit exemption for intra-group payments. If cross-border payments between related entities exceed the 25-payment threshold in a quarter, they are technically reportable. However, purely financial flows (loans, dividends, capital injections) that are not payments for goods or services fall outside CESOP's intended scope. Intra-group payments for actual taxable supplies that meet the threshold should be assessed individually."
+  },
+  {
+    "id": "q034",
+    "category": "crosscutting_company_compliance",
+    "question": "Will newly established companies receive additional time to integrate ViDA requirements?",
+    "answer": "No specific grace period exists for newly established companies. All businesses in scope must comply from the relevant ViDA dates. Indirect relief is available via the SME scheme and OSS simplifications, and Member States may exclude businesses below national VAT thresholds from certain DRR obligations, but there is no general transition period tied to a company's age."
+  },
+  {
+    "id": "q035",
+    "category": "crosscutting_company_compliance",
+    "question": "If a national government already has its own e-invoicing or reporting system, must companies still comply with ViDA?",
+    "answer": "Yes. Companies must comply with applicable national obligations as well as ViDA's cross-border DRR rules from 1 July 2030. Member States with domestic digital reporting systems launched before 1 January 2024 have until 1 January 2035 to align with EU ViDA standards. Systems launched after January 2024 must align by 1 July 2030. Until harmonisation, companies may need to operate under both their national system and ViDA's cross-border requirements in parallel."
+  },
+  {
+    "id": "q037",
+    "category": "crosscutting_company_compliance",
+    "question": "Is ViDA enforceable upon non-profit or non-VAT-liable entities?",
+    "answer": "ViDA applies to taxable persons — entities carrying out economic activities for consideration — under the VAT Directive. Purely non-economic non-profits making only exempt or out-of-scope supplies are generally not in scope. However, if a non-profit conducts taxable B2B activities (e.g., selling goods or taxable services), it qualifies as a taxable person for those activities and is subject to ViDA obligations accordingly."
+  },
+  {
+    "id": "q038",
+    "category": "crosscutting_company_compliance",
+    "question": "Are there cases under ViDA where one entity must report VAT or transaction data on behalf of another?",
+    "answer": "Yes, in two main scenarios. First, under the platform deemed supplier rule (optional from 1 July 2028, mandatory from 1 January 2030), platforms facilitating short-term accommodation or passenger transport collect and remit VAT on behalf of non-VAT-registered underlying providers. Second, under OSS/IOSS, marketplace operators can report and remit VAT centrally on behalf of non-EU sellers. In both cases, the intermediary entity takes on the VAT liability and reporting role."
+  },
+  {
+    "id": "q039",
+    "category": "crosscutting_reporting_sharing",
+    "question": "Will the EC Purchase Listing be integrated across all EU member states under ViDA?",
+    "answer": "The current EC Sales Lists and Purchase Listings (recapitulative statements) will be abolished from 1 July 2030 and replaced by the Digital Transaction-Based Reporting (DTBR) system. DTBR operates at transaction level in near-real-time: suppliers report within 10 days of the chargeable event and recipients report acquisitions within 5 days. This dual reporting feeds into Central VIES for cross-matching, providing a far more complete and timely picture than the existing periodic listing approach."
+  },
+  {
+    "id": "q040",
+    "category": "crosscutting_reporting_sharing",
+    "question": "What is VIES, and what is its role under ViDA?",
+    "answer": "VIES (VAT Information Exchange System) is the existing EU infrastructure for VAT number verification and EC Sales List data exchange between Member States. Under ViDA, it is upgraded to a Central VIES platform that: stores intra-community transaction data reported under DRR, cross-checks supplier and customer reports to detect mismatches, aggregates data by VAT number for national authorities, and integrates data from other sources including CESOP and EU customs systems. It also gives taxpayers visibility into what is being reported against their own VAT numbers."
+  },
+  {
+    "id": "q041",
+    "category": "crosscutting_reporting_sharing",
+    "question": "To whom do national authorities transmit invoice data?",
+    "answer": "Businesses transmit e-invoice and transaction data to their own national tax authority. The national authority then forwards this data to the Central VIES system operated by the European Commission. Other Member States' tax authorities access the data through Central VIES for cross-matching and audit purposes. PSPs similarly report to national tax authorities, which pass the data to CESOP — the same layered model applies throughout ViDA's reporting architecture."
+  },
+  {
+    "id": "q043",
+    "category": "crosscutting_reporting_sharing",
+    "question": "Will reporting rules be harmonised across all EU member states?",
+    "answer": "Yes, harmonisation is a core ViDA objective. From 1 July 2030, a single EU-wide DRR standard (EN 16931, as revised) applies to all cross-border B2B transactions. Domestic systems in place before 1 January 2024 must align with EU standards by 1 January 2035; those introduced after 2024 must align by 1 July 2030. Member States retain some flexibility in domestic implementation details during the transition period, but the end-state is a uniform EU-wide reporting regime."
+  },
+  {
+    "id": "q044",
+    "category": "crosscutting_reporting_sharing",
+    "question": "What is the timeline for rolling out the various components of ViDA?",
+    "answer": "Key milestones: (1) 14 April 2025 — ViDA enters into force; MS may mandate domestic e-invoicing without EC approval; IOSS improvements. (2) 1 January 2027 — OSS/IOSS clarifications; OSS extended to electricity, gas and heat. (3) 1 July 2028 — Deemed supplier rule (optional); mandatory reverse charge for non-established/non-registered B2B suppliers; Single VAT Registration reforms; ESLs extended to cover reverse-charge supplies. (4) 1 January 2030 — Deemed supplier rule becomes mandatory for accommodation and transport platforms. (5) 1 July 2030 — Mandatory DRR and e-invoicing for cross-border B2B; ESLs replaced by DTBR. (6) 1 January 2035 — All domestic digital reporting systems must align with EU ViDA standards."
+  },
+  {
+    "id": "q045",
+    "category": "reverse_charge",
+    "question": "What is the reverse charge mechanism?",
+    "answer": "The reverse charge shifts the obligation to account for and pay VAT from the supplier to the customer. The supplier issues an invoice without VAT; the customer self-assesses, declaring both an output VAT liability and (where entitled) a corresponding input VAT deduction in their own VAT return. ViDA significantly extends this mechanism: from 1 July 2028, it becomes mandatory for all B2B supplies by non-established, non-registered suppliers across the EU, eliminating the need for foreign suppliers to register locally for those transactions."
+  },
+  {
+    "id": "q046",
+    "category": "reverse_charge",
+    "question": "What if a supplier cannot issue a ViDA-compliant e-invoice?",
+    "answer": "From 1 July 2030, a compliant structured e-invoice (EN 16931) is a substantive condition for VAT exemption on the supplier side and input VAT deduction on the customer side for in-scope cross-border B2B transactions. If a supplier cannot issue a compliant e-invoice, the transaction's VAT treatment may be challenged — the supplier risks losing zero-rating and the customer risks losing the right to deduct. Workarounds include customer self-billing (where permitted) or use of an accredited e-invoicing platform. Businesses should assess system readiness well before 2030."
+  },
+  {
+    "id": "q048",
+    "category": "reverse_charge",
+    "question": "Is the reverse charge mechanism applicable to transactions between sister companies?",
+    "answer": "The trigger for the ViDA mandatory reverse charge is the supplier's lack of establishment or VAT registration in the Member State where the supply is taxable — not the ownership relationship between the parties. If a sister company making a cross-border B2B supply has no establishment or VAT registration in the recipient's Member State, the mandatory reverse charge applies from 1 July 2028, regardless of the intra-group relationship. If both entities are in the same Member State, or if the supplier is locally registered, ordinary VAT rules apply."
+  },
+  {
+    "id": "q049",
+    "category": "reverse_charge",
+    "question": "Can a company invoice without VAT if the supply would normally be subject to local VAT but falls under reverse charge?",
+    "answer": "Yes — this is not only permitted but required. Under reverse charge, the supplier issues an invoice with no VAT charged, referencing the applicable legal basis (e.g., 'VAT: Reverse Charge — Article 194 VAT Directive' or the equivalent national provision). From 1 July 2030, for DRR-covered transactions, the e-invoice must also include the appropriate reverse-charge codes/flags to ensure correct automated cross-matching in Central VIES. Suppliers must not charge VAT on such supplies, as the customer self-assesses."
+  },
+  {
+    "id": "q050",
+    "category": "reverse_charge",
+    "question": "How does the reverse charge mechanism work for foreign companies without a branch in a member state?",
+    "answer": "From 1 July 2028, if a foreign company makes a taxable B2B supply in a Member State where it has no establishment and no local VAT registration, the mandatory reverse charge applies. The foreign supplier invoices without local VAT; the local business customer self-assesses both output and (where recoverable) input VAT via their domestic VAT return. This eliminates the obligation for the foreign supplier to register for VAT in that Member State for these supplies — a core goal of the Single VAT Registration pillar."
+  },
+  {
+    "id": "q051",
+    "category": "reverse_charge",
+    "question": "How will the reverse charge mechanism be rolled out under ViDA?",
+    "answer": "The rollout is phased: from 1 July 2028, the extended mandatory reverse charge applies to all B2B supplies by non-established, non-registered suppliers; these transactions are included in the EC Sales Lists from the same date. From 1 July 2030, reverse-charge transactions are fully integrated into the DTBR system, replacing ESL reporting. E-invoices for reverse-charge supplies must comply with EN 16931 and be reported near-real-time to national authorities and onward to Central VIES. The mechanism thus moves from a periodic listing approach in 2028 to full digital transaction-level reporting in 2030."
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "description": "Generation-guardrail ablation: scoped (EU VAT expert) vs neutral ('Answer the question.') system prompt.",
+  "judge_model": "phi3",
+  "rows": [
+    {
+      "model": "phi3",
+      "condition": "base",
+      "scoped": 3.8,
+      "neutral": 4.0,
+      "delta": 0.2
+    },
+    {
+      "model": "phi3",
+      "condition": "rag",
+      "scoped": 4.0,
+      "neutral": 4.4,
+      "delta": 0.4
+    },
+    {
+      "model": "llama3",
+      "condition": "base",
+      "scoped": 3.7,
+      "neutral": 4.2,
+      "delta": 0.5
+    },
+    {
+      "model": "llama3",
+      "condition": "rag",
+      "scoped": 3.9,
+      "neutral": 4.1,
+      "delta": 0.2
+    },
+    {
+      "model": "gemma2",
+      "condition": "base",
+      "scoped": 4.3,
+      "neutral": 3.7,
+      "delta": -0.6
+    },
+    {
+      "model": "gemma2",
+      "condition": "rag",
+      "scoped": 4.0,
+      "neutral": 4.1,
+      "delta": 0.1
+    }
+  ],
+  "mean_delta_base": 0.03,
+  "mean_delta_rag": 0.23
+}

@@ -1,0 +1,229 @@
+{
+  "judge_model": "gemma2",
+  "results_file": "C:\\code\\Finetuning\\benchmark\\results\\benchmark_results_nofilter.json",
+  "summary": {
+    "phi3_rag": {
+      "mean": 3.7,
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4
+      ]
+    },
+    "phi3_ft_rag": {
+      "mean": 3.3,
+      "scores": [
+        4,
+        3,
+        3,
+        4,
+        2,
+        4,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    "llama3_rag": {
+      "mean": 3.9,
+      "scores": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "llama3_ft_rag": {
+      "mean": 3.9,
+      "scores": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "gemma2_rag": {
+      "mean": 3.9,
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ]
+    },
+    "gemma2_ft_rag": {
+      "mean": 3.6,
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        2,
+        4
+      ]
+    }
+  },
+  "rag_gain_vs_base": {},
+  "per_question": [
+    {
+      "question_id": "s001",
+      "question": "When will e-invoicing become mandatory under ViDA?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 4,
+        "phi3_ft_rag": 4,
+        "llama3_rag": 3,
+        "llama3_ft_rag": 3,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 4
+      }
+    },
+    {
+      "question_id": "s002",
+      "question": "What is PEPPOL, and what role does it play in e-invoicing?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 4,
+        "phi3_ft_rag": 3,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 4
+      }
+    },
+    {
+      "question_id": "s003",
+      "question": "Will data need to be available or submitted faster under ViDA compared to current systems?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 3,
+        "phi3_ft_rag": 3,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 4
+      }
+    },
+    {
+      "question_id": "s004",
+      "question": "What changes does ViDA introduce for platform operators?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 3,
+        "phi3_ft_rag": 4,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 4
+      }
+    },
+    {
+      "question_id": "s005",
+      "question": "Will it be possible to obtain VAT refunds or VAT returns through the OSS under ViDA?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 4,
+        "phi3_ft_rag": 2,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 2
+      }
+    },
+    {
+      "question_id": "s006",
+      "question": "Does ViDA require reporting payments related to cross-border transactions?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 4,
+        "phi3_ft_rag": 4,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 4
+      }
+    },
+    {
+      "question_id": "s007",
+      "question": "Must businesses retain invoice data even after reporting through e-invoicing systems, and for how long?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 4,
+        "phi3_ft_rag": 3,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 4
+      }
+    },
+    {
+      "question_id": "s008",
+      "question": "What is the EC Sales Listing, and how will it change under ViDA?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 3,
+        "phi3_ft_rag": 3,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 4
+      }
+    },
+    {
+      "question_id": "s009",
+      "question": "Does the reverse charge mechanism already apply to certain sectors?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 4,
+        "phi3_ft_rag": 3,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 4,
+        "gemma2_ft_rag": 2
+      }
+    },
+    {
+      "question_id": "s010",
+      "question": "Will the reverse charge rules be harmonised across EU member states?",
+      "reference_answer": null,
+      "scores": {
+        "phi3_rag": 4,
+        "phi3_ft_rag": 4,
+        "llama3_rag": 4,
+        "llama3_ft_rag": 4,
+        "gemma2_rag": 3,
+        "gemma2_ft_rag": 4
+      }
+    }
+  ]
+}

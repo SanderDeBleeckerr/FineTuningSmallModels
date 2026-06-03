@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q006",
+    "category": "pillar1_einvoicing",
+    "question": "Is e-invoicing mandatory if the supplier is outside the EU?",
+    "answer": "Before 2030 no, after 2030 yes via Digital Reporting Requirements."
+  },
+  {
+    "id": "q010",
+    "category": "pillar1_einvoicing",
+    "question": "Will e-invoicing ever be required for transactions with private persons?",
+    "answer": "No, there are currently no plans to require e-invoicing for private non commercial transactions."
+  },
+  {
+    "id": "q011",
+    "category": "pillar1_einvoicing",
+    "question": "Within how many days after a transaction must an e-invoice be issued?",
+    "answer": "For cross-border transactions the deadline would be 10 days after the chargeable event. Summary invoices have a deadline 10 days after the calendar month. Recipients may also need to report data 5 days after receiving."
+  },
+  {
+    "id": "q021",
+    "category": "pillar2_platform_economy",
+    "question": "How does ViDA influence VAT obligations for platforms that serve cross-border customers?",
+    "answer": "VIDA influences cross-border customers via non union OSS and DRR obligation. Currently "
+  },
+  {
+    "id": "q033",
+    "category": "pillar3b_psp_reporting",
+    "question": "Must intra-group payments (e.g., holding and subsidiary transactions) be reported under ViDA?",
+    "answer": "There is no explicit exemption for intra-group payments. If cross-border payments between related entities exceed the 25-payment threshold in a quarter, they are technically reportable. However, purely financial flows (loans, dividends, capital injections) that are not payments for goods or services fall outside CESOP's intended scope. Intra-group payments for actual taxable supplies that meet the threshold should be assessed individually."
+  },
+  {
+    "id": "q034",
+    "category": "crosscutting_company_compliance",
+    "question": "Will newly established companies receive additional time to integrate ViDA requirements?",
+    "answer": "No specific grace period exists for newly established companies. All businesses in scope must comply from the relevant ViDA dates. Indirect relief is available via the SME scheme and OSS simplifications, and Member States may exclude businesses below national VAT thresholds from certain DRR obligations, but there is no general transition period tied to a company's age."
+  },
+  {
+    "id": "q038",
+    "category": "crosscutting_company_compliance",
+    "question": "Are there cases under ViDA where one entity must report VAT or transaction data on behalf of another?",
+    "answer": "Yes, in two main scenarios. First, under the platform deemed supplier rule (optional from 1 July 2028, mandatory from 1 January 2030), platforms facilitating short-term accommodation or passenger transport collect and remit VAT on behalf of non-VAT-registered underlying providers. Second, under OSS/IOSS, marketplace operators can report and remit VAT centrally on behalf of non-EU sellers. In both cases, the intermediary entity takes on the VAT liability and reporting role."
+  },
+  {
+    "id": "q040",
+    "category": "crosscutting_reporting_sharing",
+    "question": "What is VIES, and what is its role under ViDA?",
+    "answer": "VIES (VAT Information Exchange System) is the existing EU infrastructure for VAT number verification and EC Sales List data exchange between Member States. Under ViDA, it is upgraded to a Central VIES platform that: stores intra-community transaction data reported under DRR, cross-checks supplier and customer reports to detect mismatches, aggregates data by VAT number for national authorities, and integrates data from other sources including CESOP and EU customs systems. It also gives taxpayers visibility into what is being reported against their own VAT numbers."
+  },
+  {
+    "id": "q041",
+    "category": "crosscutting_reporting_sharing",
+    "question": "To whom do national authorities transmit invoice data?",
+    "answer": "Businesses transmit e-invoice and transaction data to their own national tax authority. The national authority then forwards this data to the Central VIES system operated by the European Commission. Other Member States' tax authorities access the data through Central VIES for cross-matching and audit purposes. PSPs similarly report to national tax authorities, which pass the data to CESOP — the same layered model applies throughout ViDA's reporting architecture."
+  },
+  {
+    "id": "q048",
+    "category": "reverse_charge",
+    "question": "Is the reverse charge mechanism applicable to transactions between sister companies?",
+    "answer": "The trigger for the ViDA mandatory reverse charge is the supplier's lack of establishment or VAT registration in the Member State where the supply is taxable — not the ownership relationship between the parties. If a sister company making a cross-border B2B supply has no establishment or VAT registration in the recipient's Member State, the mandatory reverse charge applies from 1 July 2028, regardless of the intra-group relationship. If both entities are in the same Member State, or if the supplier is locally registered, ordinary VAT rules apply."
+  }
+]
